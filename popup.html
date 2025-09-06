@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OpenRoute Service</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h2>🌍 OpenRoute Service</h2>
+
+    <div class="section">
+      <label for="apiKey">API Key:</label>
+      <input type="text" id="apiKey" placeholder="Paste your ORS API key">
+      <a href="https://account.heigit.org/manage/profile" target="_blank" class="link">Get an API Key</a>
+    </div>
+
+  <div class="section">
+  <label for="origin">Origin Location:</label>
+  <input type="text" id="origin" placeholder="e.g. Lyon, France">
+  <button id="useCurrentLocationBtn" class="small-btn">📍 Use Current Location feat. unavailable</button>
+  </div>
+
+    <button id="saveBtn">💾 Save Settings</button>
+
+    <hr>
+
+    <h3>🚗 Last Travel Results</h3>
+    <div class="results" id="results">No recent request.</div>
+
+    <button id="clearBtn" class="danger">🗑️ Clear Data</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

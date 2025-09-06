@@ -1,0 +1,99 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f0f2f5;
+  margin: 0;
+  padding: 0;
+  width: 320px;
+  box-sizing: border-box;
+}
+
+.small-btn {
+  margin-top: 6px;
+  padding: 6px 8px;
+  font-size: 0.85em;
+  background-color: #6c63ff;
+  border: none;
+  color: white;
+  border-radius: 4px;
+  width: auto;
+  cursor: pointer;
+}
+
+.small-btn:hover {
+  background-color: #574fd9;
+}
+
+.container {
+  padding: 16px;
+  background: #ffffffaa;
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  margin: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h2, h3 {
+  margin: 10px 0;
+  font-weight: 600;
+}
+
+.section {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  font-size: 0.95em;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95em;
+  transition: border 0.2s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4a90e2;
+}
+
+button {
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  padding: 10px;
+  font-size: 1em;
+  border-radius: 6px;
+  width: 100%;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #357ab7;
+}
+
+button.danger {
+  background-color: #e94e4e;
+}
+
+button.danger:hover {
+  background-color: #c43d3d;
+}
+
+.results {
+  background-color: #f9f9f9;
+  padding: 10px;
+  font-size: 0.85em;
+  white-space: pre-wrap;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  max-height: 180px;
+  overflow-y: auto;
+}
